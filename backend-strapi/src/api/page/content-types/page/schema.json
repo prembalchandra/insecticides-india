@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": { "singularName": "page", "pluralName": "pages", "displayName": "Page" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "seo": { "type": "component", "repeatable": false, "component": "shared.seo" },
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.hero-banner",
+        "sections.inner-hero-banner",
+        "sections.about-intro",
+        "sections.stats-counter",
+        "sections.product-showcase",
+        "sections.crop-solutions-grid",
+        "sections.r-and-d-section",
+        "sections.sustainability-section",
+        "sections.testimonials-slider",
+        "sections.news-media-section",
+        "sections.cta-banner",
+        "sections.board-directors-grid",
+        "sections.governance-cta-strip",
+        "sections.purpose-split-cards",
+        "sections.values-grid",
+        "sections.journey-timeline",
+        "sections.partner-logos",
+        "sections.contact-form-section",
+        "sections.faq-section",
+        "sections.iil-at-glance"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "insecticides-india-cms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strapi 5 Headless CMS for Insecticides (India) Limited",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "console": "strapi console",
+    "seed": "node ./scripts/seed-all.js"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.68.0",
+    "@strapi/plugin-users-permissions": "5.68.0",
+    "@strapi/strapi": "5.68.0",
+    "better-sqlite3": "^13.2.0",
+    "mysql2": "^3.12.0",
+    "pg": "^8.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.3",
+    "styled-components": "^6.1.14"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  }
+}

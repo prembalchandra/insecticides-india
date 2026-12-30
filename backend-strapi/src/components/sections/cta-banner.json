@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_cta_banners",
+  "info": { "displayName": "CTA Banner", "icon": "bullhorn" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "variant": { "type": "enumeration", "enum": ["green-field", "frosted-lab"], "default": "green-field" },
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" }
+  }
+}

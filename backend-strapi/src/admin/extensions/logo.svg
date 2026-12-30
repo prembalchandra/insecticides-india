@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none">
+  <rect x="2" y="4" width="38" height="40" rx="7" fill="#74B72E"/>
+  <path d="M8 23L19 37H23L34 23H28.8L21 33L13.2 23H8Z" fill="#FFFFFF"/>
+  <circle cx="21" cy="15.5" r="5.5" fill="#F48220" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text x="50" y="27" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="19" fill="#007A37" letter-spacing="-0.5">insecticides</text>
+  <text x="51" y="38" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="8.5" fill="#58615B" letter-spacing="1.4">(INDIA) LIMITED • CMS</text>
+</svg>

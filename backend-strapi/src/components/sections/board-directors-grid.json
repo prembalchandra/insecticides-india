@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_board_directors_grids",
+  "info": { "displayName": "Board Directors Grid", "icon": "user" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "ctaLabel": { "type": "string", "default": "READ MORE" },
+    "members": { "type": "relation", "relation": "oneToMany", "target": "api::board-member.board-member" }
+  }
+}

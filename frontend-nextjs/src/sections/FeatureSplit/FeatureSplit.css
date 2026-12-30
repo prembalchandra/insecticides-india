@@ -1,0 +1,151 @@
+.feature-split-section {
+  padding: 88px 0;
+  background-color: var(--surface-white);
+  overflow: hidden;
+}
+
+.feature-split__inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.feature-split-section.is-reversed .feature-split__content {
+  order: 2;
+}
+
+.feature-split-section.is-reversed .feature-split__media {
+  order: 1;
+}
+
+.feature-split__pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid #d4dbd1;
+  color: var(--ink-muted);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.feature-split__heading {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 700;
+  color: var(--brand-orange);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  white-space: pre-line;
+}
+
+.feature-split__description {
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--ink-body);
+  margin-bottom: 30px;
+  max-width: 560px;
+}
+
+.feature-split__photo-frame {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card-hover);
+  aspect-ratio: 4 / 3;
+}
+
+.feature-split__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms var(--ease-out-smooth);
+}
+
+.feature-split__photo-frame:hover .feature-split__img {
+  transform: scale(1.03);
+}
+
+/* "Together We Rise" masked emblem visual */
+.together-emblem-card {
+  position: relative;
+  max-width: 440px;
+  margin: 0 auto;
+  padding-top: 24px;
+}
+
+.together-emblem-card__photo-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 1.08 / 1;
+  box-shadow: 0 18px 40px rgba(15, 28, 18, 0.1);
+}
+
+.together-emblem-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.together-emblem-card__cutout {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.together-emblem-card__title {
+  position: absolute;
+  top: -12px;
+  right: -6px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(32px, 3.6vw, 44px);
+  line-height: 0.94;
+  color: var(--brand-forest-deep);
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(4px);
+  padding: 8px 14px 10px 18px;
+  border-radius: 12px;
+  pointer-events: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 960px) {
+  .feature-split-section {
+    padding: 64px 0;
+  }
+
+  .feature-split__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .feature-split-section.is-reversed .feature-split__content,
+  .feature-split-section.is-reversed .feature-split__media {
+    order: initial;
+  }
+
+  .feature-split__description {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .together-emblem-card__title {
+    font-size: 32px;
+    top: -4px;
+  }
+}
+
+/* end about feature split section */

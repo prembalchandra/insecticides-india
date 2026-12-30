@@ -1,0 +1,139 @@
+.cta-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cta-banner__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Frosted Lab Variant (Homepage v2) */
+.cta-banner--frosted {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+}
+
+.cta-banner__tint-lab {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(16, 26, 22, 0.25) 0%, rgba(16, 26, 22, 0.14) 55%, rgba(16, 26, 22, 0.3) 100%);
+}
+
+.cta-banner__frosted-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cta-banner__glass-card {
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-xl);
+  padding: 44px 42px;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.16);
+}
+
+.cta-banner__glass-title {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 2.8vw, 36px);
+  font-weight: 700;
+  color: var(--brand-forest);
+  line-height: 1.2;
+  margin-bottom: 16px;
+  white-space: pre-line;
+}
+
+.cta-banner__glass-desc {
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: #36403a;
+  margin-bottom: 26px;
+}
+
+/* Green Field CTA Band (Homepage v2) */
+.cta-banner--green {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  padding: 72px 0;
+}
+
+.cta-banner__tint-green {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(89, 165, 19, 0.86) 0%, rgba(116, 183, 46, 0.82) 60%, rgba(65, 138, 12, 0.88) 100%);
+}
+
+.cta-banner__center-inner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 780px;
+}
+
+.cta-banner__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 12px;
+}
+
+.cta-banner__green-title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1.18;
+  color: var(--surface-white);
+  white-space: pre-line;
+  margin-bottom: 22px;
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.14);
+}
+
+.cta-banner__green-desc {
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 26px;
+}
+
+.cta-banner__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .cta-banner--frosted {
+    min-height: 400px;
+    padding: 40px 0;
+  }
+
+  .cta-banner__frosted-inner {
+    justify-content: center;
+  }
+
+  .cta-banner__glass-card {
+    padding: 32px 26px;
+  }
+
+  .cta-banner--green {
+    padding: 56px 0;
+  }
+}
+
+/* end cta banner block */

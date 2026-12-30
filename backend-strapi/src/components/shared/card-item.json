@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_card_items",
+  "info": { "displayName": "Card Item", "icon": "layout", "description": "Reusable editable card with icon/image and visibility toggle" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "subtitle": { "type": "string" },
+    "description": { "type": "text" },
+    "iconOrImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "linkUrl": { "type": "string" },
+    "linkLabel": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

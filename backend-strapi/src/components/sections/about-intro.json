@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sections_about_intros",
+  "info": { "displayName": "About Intro", "icon": "columns" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "tagline": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "description": { "type": "richtext" },
+    "sideImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" },
+    "highlights": { "type": "component", "repeatable": true, "component": "shared.text-item" }
+  }
+}

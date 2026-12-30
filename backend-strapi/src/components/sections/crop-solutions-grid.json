@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_crop_solutions_grids",
+  "info": { "displayName": "Crop Solutions Grid", "icon": "plant" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "cropSolutions": { "type": "relation", "relation": "oneToMany", "target": "api::crop-solution.crop-solution" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" }
+  }
+}

@@ -1,0 +1,93 @@
+.journey-timeline-section {
+  padding: 84px 0;
+  background-color: var(--surface-muted);
+}
+
+.timeline-track {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-track::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 72px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--brand-orange) 0%, var(--brand-green) 100%);
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 144px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.timeline-item__marker {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.timeline-item__year {
+  background-color: var(--brand-orange);
+  color: var(--surface-white);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 6px 16px rgba(244, 130, 32, 0.28);
+  white-space: nowrap;
+}
+
+.timeline-item__card {
+  background-color: var(--surface-white);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
+}
+
+.timeline-item__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--brand-forest);
+  margin-bottom: 6px;
+}
+
+.timeline-item__desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-body);
+}
+
+@media (max-width: 680px) {
+  .journey-timeline-section {
+    padding: 56px 0;
+  }
+
+  .timeline-track::before {
+    left: 16px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-left: 34px;
+  }
+
+  .timeline-item__marker {
+    justify-content: flex-start;
+  }
+}
+
+/* end company journey timeline */

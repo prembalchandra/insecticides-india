@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_slide_items",
+  "info": { "displayName": "Slide Item", "icon": "picture" },
+  "options": {},
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "image": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

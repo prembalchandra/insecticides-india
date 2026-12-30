@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_r_and_d_sections",
+  "info": { "displayName": "R&D Section", "icon": "lightbulb" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "description": { "type": "richtext" },
+    "featureCards": { "type": "component", "repeatable": true, "component": "shared.card-item" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" }
+  }
+}

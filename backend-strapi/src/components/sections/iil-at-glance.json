@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_sections_iil_at_glances",
+  "info": { "displayName": "IIL at Glance", "icon": "slideshow", "description": "3-card responsive visual showcase carousel with floating labels" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true, "default": "IIL at Glance" },
+    "cards": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}

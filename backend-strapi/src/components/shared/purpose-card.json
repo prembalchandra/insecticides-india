@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_purpose_cards",
+  "info": { "displayName": "Purpose Card", "icon": "sparkle" },
+  "options": {},
+  "attributes": {
+    "badge": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text", "required": true },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

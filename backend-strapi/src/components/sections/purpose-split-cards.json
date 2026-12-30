@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_purpose_split_cards",
+  "info": { "displayName": "Purpose Split Cards", "icon": "layout" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "cards": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}

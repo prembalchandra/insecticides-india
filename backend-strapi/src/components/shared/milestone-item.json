@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_milestone_items",
+  "info": { "displayName": "Milestone Item", "icon": "clock" },
+  "options": {},
+  "attributes": {
+    "year": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text", "required": true },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

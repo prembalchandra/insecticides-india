@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_stats_counters",
+  "info": { "displayName": "Stats Counter", "icon": "chartBubble" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string" },
+    "subtitle": { "type": "text" },
+    "theme": { "type": "enumeration", "enum": ["light", "green", "orange"], "default": "light" },
+    "stats": { "type": "component", "repeatable": true, "component": "shared.stat-item" }
+  }
+}

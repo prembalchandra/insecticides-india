@@ -1,0 +1,49 @@
+.partner-logos-section {
+  padding: 76px 0 88px;
+  background-color: var(--surface-cream);
+  background-image: radial-gradient(rgba(0, 122, 55, 0.045) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.partner-logos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.partner-logo-card {
+  background-color: var(--surface-white);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(226, 232, 224, 0.72);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.partner-logo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+@media (max-width: 960px) {
+  .partner-logos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .partner-logos-section {
+    padding: 52px 0 60px;
+  }
+
+  .partner-logos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* end collaboration partner logos */

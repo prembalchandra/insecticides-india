@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_sections_governance_cta_strips",
+  "info": { "displayName": "Governance CTA Strip", "icon": "filePdf" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string" },
+    "buttons": { "type": "component", "repeatable": true, "component": "shared.pdf-button" }
+  }
+}

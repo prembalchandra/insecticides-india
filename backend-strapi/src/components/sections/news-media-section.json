@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_sections_news_media_sections",
+  "info": { "displayName": "News & Media Section", "icon": "newspaper" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "limit": { "type": "integer", "default": 6 },
+    "layout": { "type": "enumeration", "enum": ["carousel", "grid"], "default": "carousel" },
+    "articles": { "type": "relation", "relation": "oneToMany", "target": "api::blog-and-media.blog-and-media" },
+    "ctaButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" }
+  }
+}

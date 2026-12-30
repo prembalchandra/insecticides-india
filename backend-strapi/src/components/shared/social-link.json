@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_social_links",
+  "info": { "displayName": "Social Link", "icon": "globe" },
+  "options": {},
+  "attributes": {
+    "platform": { "type": "enumeration", "enum": ["facebook", "twitter", "linkedin", "youtube", "instagram", "other"], "required": true },
+    "icon": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "url": { "type": "string", "required": true },
+    "label": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

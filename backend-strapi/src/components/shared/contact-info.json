@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_contact_infos",
+  "info": { "displayName": "Contact Info", "icon": "phone", "description": "Corporate contact numbers, email, address and map URL" },
+  "options": {},
+  "attributes": {
+    "phone": { "type": "string" },
+    "tollFreeNumber": { "type": "string" },
+    "email": { "type": "email" },
+    "investorEmail": { "type": "email" },
+    "corporateAddress": { "type": "text" },
+    "googleMapsLink": { "type": "string" },
+    "workingHours": { "type": "string" }
+  }
+}

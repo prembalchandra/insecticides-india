@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_stat_items",
+  "info": { "displayName": "Stat Item", "icon": "chartPie" },
+  "options": {},
+  "attributes": {
+    "number": { "type": "string", "required": true },
+    "suffix": { "type": "string" },
+    "label": { "type": "string", "required": true },
+    "icon": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "hoverImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

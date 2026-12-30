@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" fill="none">
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="2.2" fill="#DCE2DC"/>
+  </pattern>
+  <g fill="url(#dot)" opacity="0.65">
+    <!-- North America -->
+    <path d="M90 90 Q170 40 270 65 L320 130 L260 220 L205 260 L165 215 L110 175 Z"/>
+    <!-- South America -->
+    <path d="M240 275 L315 290 L345 360 L300 470 L255 440 L235 340 Z"/>
+    <!-- Europe -->
+    <path d="M510 75 Q590 50 655 85 L645 155 L560 175 L505 145 Z"/>
+    <!-- Africa -->
+    <path d="M520 185 Q620 175 660 230 L645 345 L585 420 L535 360 L500 265 Z"/>
+    <!-- Asia / India -->
+    <path d="M660 75 Q850 45 1030 115 L1005 235 L915 270 L835 320 L785 265 L710 245 L665 165 Z"/>
+    <!-- Australia -->
+    <path d="M920 340 Q1010 325 1055 375 L1020 445 L930 430 Z"/>
+  </g>
+</svg>

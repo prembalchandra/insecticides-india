@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_pdf_buttons",
+  "info": { "displayName": "PDF Button", "icon": "filePdf" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "href": { "type": "string" },
+    "file": { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+    "variant": { "type": "enumeration", "enum": ["solid-orange", "outline-orange", "solid-green"], "default": "solid-orange" }
+  }
+}

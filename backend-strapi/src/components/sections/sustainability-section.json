@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sections_sustainability_sections",
+  "info": { "displayName": "Sustainability Section", "icon": "earth" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "description": { "type": "richtext" },
+    "bannerImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "impactCards": { "type": "component", "repeatable": true, "component": "shared.card-item" },
+    "reportButton": { "type": "component", "repeatable": false, "component": "shared.cta-button" }
+  }
+}

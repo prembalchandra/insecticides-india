@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_inner_hero_banners",
+  "info": { "displayName": "Inner Hero Banner", "icon": "landscape" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "badgeLabel": { "type": "string" },
+    "title": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "overlayStyle": { "type": "enumeration", "enum": ["boardroom", "agri-dark", "forest-green"], "default": "boardroom" },
+    "breadcrumbs": { "type": "component", "repeatable": true, "component": "shared.sub-link" }
+  }
+}

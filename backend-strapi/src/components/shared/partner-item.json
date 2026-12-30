@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_partner_items",
+  "info": { "displayName": "Partner Item", "icon": "briefcase" },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "country": { "type": "string" },
+    "description": { "type": "string" },
+    "logo": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

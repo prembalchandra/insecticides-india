@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_office_pins",
+  "info": { "displayName": "Office Pin", "icon": "pinMap" },
+  "options": {},
+  "attributes": {
+    "city": { "type": "string", "required": true },
+    "state": { "type": "string" },
+    "officeType": { "type": "enumeration", "enum": ["corporate", "plant", "rd", "regional"], "default": "regional" },
+    "xPercent": { "type": "float", "required": true },
+    "yPercent": { "type": "float", "required": true },
+    "address": { "type": "text" }
+  }
+}

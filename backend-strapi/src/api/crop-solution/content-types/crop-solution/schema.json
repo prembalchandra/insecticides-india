@@ -1,0 +1,17 @@
+{
+  "kind": "collectionType",
+  "collectionName": "crop_solutions",
+  "info": { "singularName": "crop-solution", "pluralName": "crop-solutions", "displayName": "Crop Solution" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "cropName": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "cropName", "required": true },
+    "season": { "type": "enumeration", "enum": ["Kharif", "Rabi", "Zaid", "Perennial"], "default": "Kharif" },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "bannerImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "overview": { "type": "richtext" },
+    "commonPests": { "type": "component", "repeatable": true, "component": "shared.text-item" },
+    "recommendedProducts": { "type": "relation", "relation": "manyToMany", "target": "api::product.product", "mappedBy": "crops" },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

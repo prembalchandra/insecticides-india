@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_sub_links",
+  "info": { "displayName": "Sub Link", "icon": "link", "description": "Nested dropdown or footer link item" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "url": { "type": "string", "required": true },
+    "openInNewTab": { "type": "boolean", "default": false },
+    "isVisible": { "type": "boolean", "default": true }
+  }
+}

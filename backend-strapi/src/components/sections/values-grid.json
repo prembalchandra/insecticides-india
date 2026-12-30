@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_values_grids",
+  "info": { "displayName": "Values Grid", "icon": "grid" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "items": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}

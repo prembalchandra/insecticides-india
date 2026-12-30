@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_nav_items",
+  "info": { "displayName": "Nav Item", "icon": "bulletList", "description": "Header navigation item with nested subLinks" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "url": { "type": "string", "required": true },
+    "openInNewTab": { "type": "boolean", "default": false },
+    "isVisible": { "type": "boolean", "default": true },
+    "subLinks": { "type": "component", "repeatable": true, "component": "shared.sub-link" }
+  }
+}

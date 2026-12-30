@@ -1,0 +1,193 @@
+.site-footer {
+  position: relative;
+  background-color: var(--brand-forest);
+  color: var(--surface-white);
+  overflow: hidden;
+}
+
+.site-footer__pattern {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.site-footer__inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.7fr 1.25fr 1fr 0.9fr 0.9fr;
+  gap: 36px;
+  padding-top: 64px;
+  padding-bottom: 52px;
+  align-items: start;
+}
+
+.site-footer__brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.site-footer__logo {
+  display: inline-flex;
+  width: fit-content;
+}
+
+.site-footer__tagline {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 300px;
+}
+
+.site-footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-footer__social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--brand-orange);
+  color: var(--surface-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.site-footer__social-btn:hover {
+  transform: translateY(-2px) scale(1.06);
+  background-color: var(--brand-orange-dark);
+}
+
+.site-footer__heading {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--surface-white);
+  margin-bottom: 20px;
+}
+
+/* Interactive India Office Map */
+.site-footer__map-wrap {
+  position: relative;
+  width: 158px;
+  aspect-ratio: 360 / 400;
+}
+
+.site-footer__map-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.16));
+}
+
+.office-pin {
+  position: absolute;
+  transform: translate(-50%, -85%);
+  padding: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+  z-index: 2;
+}
+
+.office-pin:hover,
+.office-pin.is-active {
+  transform: translate(-50%, -100%) scale(1.35);
+  z-index: 10;
+}
+
+.office-pin__tooltip {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #16221b;
+  color: var(--surface-white);
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 10.5px;
+  line-height: 1.25;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+.office-pin__tooltip span {
+  font-size: 9.5px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* Link Lists */
+.site-footer__link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.site-footer__link {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.88);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+  display: inline-block;
+}
+
+.site-footer__link:hover {
+  color: var(--brand-orange);
+  transform: translateX(3px);
+}
+
+/* Copyright Strip */
+.site-footer__bottom {
+  position: relative;
+  z-index: 2;
+  background-color: var(--brand-forest-dark);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px 0;
+  text-align: center;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 1120px) {
+  .site-footer__inner {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-footer__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    padding-top: 48px;
+    padding-bottom: 40px;
+  }
+
+  .site-footer__brand-col {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__map-wrap {
+    width: 180px;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_media_images",
+  "info": { "displayName": "Media Image", "icon": "picture", "description": "Responsive desktop & mobile media image with alt text" },
+  "options": {},
+  "attributes": {
+    "desktopImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "mobileImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "altText": { "type": "string" }
+  }
+}

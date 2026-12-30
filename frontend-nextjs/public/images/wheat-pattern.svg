@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="bgFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#fafbf7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f2f3ec" stop-opacity="0.95"/>
+    </linearGradient>
+    <g id="wheat-stalk" fill="#d8dccd" opacity="0.45">
+      <path d="M0,260 C2,180 6,110 8,0 C10,110 8,180 4,260 Z"/>
+      <ellipse cx="-8" cy="24" rx="5.5" ry="13" transform="rotate(-32 -8 24)"/>
+      <ellipse cx="22" cy="28" rx="5.5" ry="13" transform="rotate(32 22 28)"/>
+      <ellipse cx="-10" cy="48" rx="6" ry="14" transform="rotate(-34 -10 48)"/>
+      <ellipse cx="22" cy="52" rx="6" ry="14" transform="rotate(34 22 52)"/>
+      <ellipse cx="-11" cy="74" rx="6.2" ry="15" transform="rotate(-36 -11 74)"/>
+      <ellipse cx="22" cy="78" rx="6.2" ry="15" transform="rotate(36 22 78)"/>
+      <ellipse cx="-10" cy="102" rx="6" ry="14" transform="rotate(-34 -10 102)"/>
+      <ellipse cx="21" cy="106" rx="6" ry="14" transform="rotate(34 21 106)"/>
+      <ellipse cx="-9" cy="130" rx="5.5" ry="13" transform="rotate(-30 -9 130)"/>
+      <ellipse cx="19" cy="134" rx="5.5" ry="13" transform="rotate(30 19 134)"/>
+    </g>
+  </defs>
+  <rect width="1440" height="420" fill="url(#bgFade)"/>
+  <g transform="translate(20,175) rotate(-14)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(105,215) rotate(8) scale(0.86)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(190,195) rotate(-6) scale(0.92)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(300,235) rotate(12) scale(0.75)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(420,210) rotate(-10) scale(0.8)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(550,245) rotate(7) scale(0.68)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(690,225) rotate(-9) scale(0.76)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(830,240) rotate(11) scale(0.72)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(970,215) rotate(-7) scale(0.82)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(1090,235) rotate(9) scale(0.78)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(1205,190) rotate(-12) scale(0.95)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(1310,205) rotate(6) scale(0.88)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <g transform="translate(1395,180) rotate(-15) scale(0.95)">
+    <use href="#wheat-stalk"/>
+  </g>
+  <path d="M0,390 Q360,340 720,378 T1440,362 L1440,420 L0,420 Z" fill="#e9ece2" opacity="0.45"/>
+</svg>

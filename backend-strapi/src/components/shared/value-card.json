@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_value_cards",
+  "info": { "displayName": "Value Card", "icon": "heart" },
+  "options": {},
+  "attributes": {
+    "icon": { "type": "string" },
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text", "required": true },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

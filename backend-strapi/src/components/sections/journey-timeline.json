@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_journey_timelines",
+  "info": { "displayName": "Journey Timeline", "icon": "calendar" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "eyebrow": { "type": "string" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "milestones": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}
