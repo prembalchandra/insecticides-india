@@ -202,8 +202,8 @@
 }
 
 .nav-menu__link:hover {
-  background-color: var(--brand-green-tint);
-  color: var(--brand-forest);
+  background-color: var(--brand-green);
+  color: var(--surface-white);
 }
 
 .main-nav__cta {
@@ -295,8 +295,12 @@
 .drawer-nav__logo {
   display: inline-flex;
   align-items: center;
-  transform: scale(0.86);
-  transform-origin: left center;
+  max-width: calc(100% - 50px);
+}
+
+.drawer-nav__logo img {
+  height: 36px !important;
+  width: auto !important;
 }
 
 .drawer-nav__close {

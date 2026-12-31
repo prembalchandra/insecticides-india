@@ -19,7 +19,7 @@ export default function CropSolutionsStrip({ data, extraData }) {
     const cards = data?.cards || [];
     return (
       <section className="crop-solutions-strip wheat-bg light-carousel">
-        <div className="site-wrap">
+        <div className="srcn-container">
           <div className="section-heading-box">
             <h2 className="section-heading">{data?.heading || 'IIL at Glance'}</h2>
           </div>
@@ -57,7 +57,7 @@ export default function CropSolutionsStrip({ data, extraData }) {
 
   return (
     <section className="crop-solutions-strip crop-solutions-strip--grid wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Solutions by Crop'}</h2>

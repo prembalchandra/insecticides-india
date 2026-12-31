@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { Facebook, Linkedin, Youtube, Instagram, MapPin } from 'lucide-react';
 import { IILLogo } from '@/components/common/BrandLogos';
+import { getStrapiMedia } from '@/lib/strapi';
 import './Footer.css';
 
 function FooterSocialIcon({ platform }) {
@@ -42,10 +43,10 @@ export default function Footer({ settings }) {
         <path d="M100 60 Q520 260 980 40 T1540 180" stroke="rgba(255,255,255,0.05)" strokeWidth="1.5" fill="none" />
       </svg>
 
-      <div className="site-wrap site-footer__inner">
+      <div className="srcn-container site-footer__inner">
         <div className="site-footer__brand-col">
           <Link href="/" className="site-footer__logo" aria-label="Insecticides (India) Limited">
-            <IILLogo variant="white" showAnniversary />
+            <IILLogo variant="white" src={getStrapiMedia(settings?.logoFooter || settings?.logo, '/images/iil-logo-25.webp')} />
           </Link>
 
           <p className="site-footer__tagline">
@@ -113,7 +114,7 @@ export default function Footer({ settings }) {
       </div>
 
       <div className="site-footer__bottom">
-        <div className="site-wrap">
+        <div className="srcn-container">
           <p>{settings?.copyrightText || '© 2026 Insecticides India. All Rights Reserved.'}</p>
         </div>
       </div>

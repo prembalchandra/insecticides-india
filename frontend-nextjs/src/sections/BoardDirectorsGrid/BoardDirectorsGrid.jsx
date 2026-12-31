@@ -44,6 +44,8 @@ export default function BoardDirectorsGrid({ data, extraData }) {
       ? data.members
       : extraData?.boardMembers) || [];
 
+  const hideCardButton = Boolean(extraData?.hideCardButton);
+
   useEffect(() => {
     if (gridRef.current) {
       animateStaggerCards(gridRef.current, '.director-card', { stagger: 0.075, duration: 0.65 });
@@ -65,7 +67,7 @@ export default function BoardDirectorsGrid({ data, extraData }) {
 
   return (
     <section className="board-directors-section wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           <h2 className="section-heading">{data?.heading || 'Meet Our Board of Directors'}</h2>
           {data?.subtitle && <p className="section-subtext">{data.subtitle}</p>}
@@ -75,20 +77,38 @@ export default function BoardDirectorsGrid({ data, extraData }) {
           {members.map((member, idx) => {
             const imgUrl = getStrapiMedia(member.photo, '/images/directors/hc-aggarwal.webp');
             return (
-              <article key={member.id || member.slug || idx} className="director-card">
+              <article
+                key={member.id || member.slug || idx}
+                className={`director-card ${hideCardButton ? 'director-card--clickable' : ''}`}
+                onClick={hideCardButton ? () => setSelectedMember(member) : undefined}
+                role={hideCardButton ? 'button' : undefined}
+                tabIndex={hideCardButton ? 0 : undefined}
+                onKeyDown={
+                  hideCardButton
+                    ? (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          setSelectedMember(member);
+                        }
+                      }
+                    : undefined
+                }
+              >
                 <DirectorPortraitRing imageUrl={imgUrl} name={member.name} size="card" />
 
                 <h3 className="director-card__name">{member.name}</h3>
                 <p className="director-card__role">{member.role}</p>
                 <p className="director-card__bio">{member.shortBio}</p>
 
-                <button
-                  type="button"
-                  className="director-card__btn"
-                  onClick={() => setSelectedMember(member)}
-                >
-                  {data?.ctaLabel || 'READ MORE'}
-                </button>
+                {!hideCardButton && (
+                  <button
+                    type="button"
+                    className="director-card__btn"
+                    onClick={() => setSelectedMember(member)}
+                  >
+                    {data?.ctaLabel || 'READ MORE'}
+                  </button>
+                )}
               </article>
             );
           })}

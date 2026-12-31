@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_collaborations_grids",
+  "info": { "displayName": "Collaborations Grid", "icon": "earth" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true, "default": "Our Current Collaborations" },
+    "subtitle": { "type": "text" },
+    "items": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}

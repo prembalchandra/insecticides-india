@@ -29,7 +29,11 @@
         "sections.partner-logos",
         "sections.contact-form-section",
         "sections.faq-section",
-        "sections.iil-at-glance"
+        "sections.iil-at-glance",
+        "sections.key-management-grid",
+        "sections.collaborations-grid",
+        "sections.brand-showcase-card",
+        "sections.journey-showcase"
       ]
     }
   }

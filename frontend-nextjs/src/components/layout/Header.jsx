@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { ChevronDown, Menu, X, Facebook, Linkedin, Youtube, Instagram } from 'lucide-react';
 import { IILLogo } from '@/components/common/BrandLogos';
+import { getStrapiMedia } from '@/lib/strapi';
 import './Header.css';
 
 function SocialIcon({ platform }) {
@@ -57,7 +58,7 @@ export default function Header({ settings }) {
   return (
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="utility-strip">
-        <div className="site-wrap-wide utility-strip__inner">
+        <div className="srcn-container utility-strip__inner">
           <div className="utility-strip__socials" aria-label="Social Media Links">
             {socialLinks.map((social, idx) => (
               <a
@@ -86,9 +87,9 @@ export default function Header({ settings }) {
         </div>
       </div>
       <div className="main-nav">
-        <div className="site-wrap-wide main-nav__inner">
+        <div className="srcn-container main-nav__inner">
           <Link href="/" className="main-nav__brand" aria-label="Insecticides (India) Limited Home">
-            <IILLogo variant="color" showAnniversary />
+            <IILLogo variant="color" src={getStrapiMedia(settings?.logo, '/images/iil-logo-25.webp')} />
           </Link>
 
           <nav className="main-nav__nav" aria-label="Primary Navigation">
@@ -152,7 +153,7 @@ export default function Header({ settings }) {
               onClick={() => setMobileOpen(false)}
               aria-label="Insecticides (India) Limited Home"
             >
-              <IILLogo variant="color" showAnniversary />
+              <IILLogo variant="color" src={getStrapiMedia(settings?.logo, '/images/iil-logo-25.webp')} />
             </Link>
             <button
               type="button"

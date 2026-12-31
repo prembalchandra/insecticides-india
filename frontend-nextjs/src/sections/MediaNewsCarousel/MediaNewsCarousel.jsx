@@ -33,7 +33,7 @@ export default function MediaNewsCarousel({ data, extraData }) {
   if (layout === 'grid') {
     return (
       <section className="media-news-section media-news--grid wheat-bg">
-        <div className="site-wrap">
+        <div className="srcn-container">
           <div className="section-heading-box">
             {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
             <h2 className="section-heading">{data?.heading || 'Latest Updates'}</h2>

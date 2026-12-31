@@ -20,6 +20,10 @@ import PartnerLogos from '@/sections/PartnerLogos/PartnerLogos';
 import ContactFormSection from '@/sections/ContactFormSection/ContactFormSection';
 import CtaBanner from '@/sections/CtaBanner/CtaBanner';
 import FaqSection from '@/sections/FaqSection/FaqSection';
+import KeyManagementGrid from '@/sections/KeyManagementGrid/KeyManagementGrid';
+import CollaborationsGrid from '@/sections/CollaborationsGrid/CollaborationsGrid';
+import BrandShowcaseCard from '@/sections/BrandShowcaseCard/BrandShowcaseCard';
+import JourneyShowcase from '@/sections/JourneyShowcase/JourneyShowcase';
 
 /**
  * Dynamic Zone registry mapping Strapi 5 `__component` keys directly to
@@ -52,6 +56,10 @@ const SECTION_MAP = {
   'sections.cta-banner': CtaBanner,
   'sections.faq-section': FaqSection,
   'sections.iil-at-glance': CropSolutionsStrip,
+  'sections.key-management-grid': KeyManagementGrid,
+  'sections.collaborations-grid': CollaborationsGrid,
+  'sections.brand-showcase-card': BrandShowcaseCard,
+  'sections.journey-showcase': JourneyShowcase,
 };
 
 /**
@@ -75,6 +83,7 @@ function normalizeSection(section) {
   }
 
   if (section.__component === 'sections.about-intro') {
+    normalized.eyebrow = section.tagline || section.eyebrow;
     normalized.image = section.sideImage?.desktopImage || section.sideImage || section.image;
     normalized.ctaLabel = section.ctaButton?.isVisible !== false ? section.ctaButton?.label : undefined;
     normalized.ctaHref = section.ctaButton?.url;
@@ -184,18 +193,26 @@ function normalizeSection(section) {
         }));
     }
     if (Array.isArray(section.categories) && section.layout === 'categories') {
+      const CATEGORY_ROUTE_MAP = {
+        Insecticides: '/insecticide',
+        Herbicides: '/herbicides',
+        Fungicides: '/fungicides',
+        Biologicals: '/biologicals-pgr',
+        'Biologicals/PGR': '/biologicals-pgr',
+        'Plant Growth Regulators': '/biologicals-pgr',
+      };
       normalized.variant = 'solutions-categories';
       normalized.categories = section.categories
         .filter((c) => c?.isVisible !== false)
         .map((c) => ({
           label: c.name,
           description: c.description || '',
-          href: `/products?category=${encodeURIComponent(c.name)}`,
+          href: CATEGORY_ROUTE_MAP[c.name] || `/products?category=${encodeURIComponent(c.name)}`,
           image: c.bannerImage?.url ? (c.bannerImage.url.startsWith('http') ? c.bannerImage.url : `${process.env.NEXT_PUBLIC_STRAPI_URL || 'http://localhost:1337'}${c.bannerImage.url}`) : '/images/sections/sol-insecticides.webp',
         }));
     } else {
       normalized.variant = 'catalog-grid';
-      normalized.showFilters = true;
+      normalized.showFilters = false;
     }
   }
 

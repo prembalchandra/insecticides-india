@@ -19,6 +19,8 @@
     "galleryImages": { "type": "media", "multiple": true, "allowedTypes": ["images"] },
     "brochurePdf": { "type": "media", "multiple": false, "allowedTypes": ["files"] },
     "isFeatured": { "type": "boolean", "default": false },
+    "isMaharatna": { "type": "boolean", "default": false },
+    "isFocusMaharatna": { "type": "boolean", "default": false },
     "isVisible": { "type": "boolean", "default": true },
     "seo": { "type": "component", "repeatable": false, "component": "shared.seo" }
   }

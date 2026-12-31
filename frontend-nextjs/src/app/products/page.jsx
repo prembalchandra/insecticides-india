@@ -1,6 +1,7 @@
 import SectionRenderer from '@/components/SectionRenderer';
 import { getPageBySlug, getProducts } from '@/lib/strapi';
 
+export const dynamic = 'force-dynamic';
 export const revalidate = 60;
 
 export async function generateMetadata() {

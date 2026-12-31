@@ -43,7 +43,7 @@ export default function ContactFormSection({ data, extraData }) {
 
   return (
     <section id="app" className="contact-form-section wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Connect With Insecticides (India)'}</h2>

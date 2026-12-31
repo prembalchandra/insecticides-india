@@ -9,7 +9,7 @@ export default function JourneyTimeline({ data }) {
 
   return (
     <section id="journey" className="journey-timeline-section">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Our Journey'}</h2>

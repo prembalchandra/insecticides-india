@@ -14,7 +14,7 @@ export default function TestimonialsCarousel({ data }) {
 
   return (
     <section className="testimonials-section light-carousel">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Farmer Voices'}</h2>

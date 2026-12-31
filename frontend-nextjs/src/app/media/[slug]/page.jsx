@@ -34,7 +34,7 @@ export default async function BlogDetailPage({ params }) {
 
   return (
     <div className="article-page">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <Link href="/media" className="article-back">
           <ArrowLeft size={16} /> Back to Media & News
         </Link>

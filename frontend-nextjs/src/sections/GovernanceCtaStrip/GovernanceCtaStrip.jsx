@@ -45,7 +45,7 @@ export default function GovernanceCtaStrip({ data }) {
 
   return (
     <section id="governance" className="governance-cta-strip">
-      <div className="site-wrap">
+      <div className="srcn-container">
         {data?.heading && <h3 className="governance-cta-strip__heading">{data.heading}</h3>}
         <div className="governance-cta-strip__actions">
           {buttons.map((btn, idx) => (

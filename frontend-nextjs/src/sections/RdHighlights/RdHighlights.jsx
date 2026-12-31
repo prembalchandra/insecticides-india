@@ -19,7 +19,7 @@ export default function RdHighlights({ data }) {
 
   return (
     <section id="oat-centre" className="rd-highlights-section wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || '4 State-of-the-Art R&D Centres'}</h2>

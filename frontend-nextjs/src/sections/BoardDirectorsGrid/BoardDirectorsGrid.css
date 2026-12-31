@@ -4,6 +4,14 @@
   padding-bottom: 92px;
 }
 
+.board-directors-section .section-heading {
+  white-space: pre-line;
+}
+
+.director-card--clickable {
+  cursor: pointer;
+}
+
 .board-directors-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

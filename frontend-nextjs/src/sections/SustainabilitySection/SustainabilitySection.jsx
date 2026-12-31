@@ -18,7 +18,7 @@ export default function SustainabilitySection({ data }) {
 
   return (
     <section id="pillars" className="sustainability-section wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Responsible Growth'}</h2>

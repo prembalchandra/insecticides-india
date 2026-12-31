@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_brand_showcase_cards",
+  "info": { "displayName": "Brand Showcase Card", "icon": "star" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "emblemImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "bodyText": { "type": "richtext" }
+  }
+}

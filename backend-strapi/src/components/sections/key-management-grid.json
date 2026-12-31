@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_key_management_grids",
+  "info": { "displayName": "Key Management Grid", "icon": "apps", "description": "4-column leadership grid pulling Key Management members" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true, "default": "Strong Leadership" },
+    "subtitle": { "type": "text" },
+    "members": { "type": "relation", "relation": "oneToMany", "target": "api::board-member.board-member" }
+  }
+}

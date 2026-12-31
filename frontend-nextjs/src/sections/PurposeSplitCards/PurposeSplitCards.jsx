@@ -10,7 +10,7 @@ export default function PurposeSplitCards({ data }) {
 
   return (
     <section id="vision" className="purpose-split-section wheat-bg">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           <h2 className="section-heading">{data?.heading || 'Our Purpose. Our Promise.'}</h2>
           {data?.subtitle && <p className="section-subtext">{data.subtitle}</p>}

@@ -3,132 +3,60 @@
 import React from 'react';
 
 /**
- * Official-style Insecticides (India) Limited Brand Logo + 25th Anniversary Mark
- * Clean crisp inline SVG matching the Figma header & footer exactly.
+ * Official Insecticides (India) Limited + 25 Years Logo Image
+ * Served as optimized transparent WebP (overridable via Strapi Global Setting).
  */
-export function IILLogo({ variant = 'color', showAnniversary = true }) {
+export function IILLogo({ variant = 'color', src = '/images/iil-logo-25.webp' }) {
   const isWhite = variant === 'white';
-  const wordColor = isWhite ? '#FFFFFF' : '#1E2421';
-  const subColor = isWhite ? 'rgba(255,255,255,0.85)' : '#39403C';
-  const dividerColor = isWhite ? 'rgba(255,255,255,0.35)' : '#D0D6CE';
 
   return (
-    <span className="brand-mark" style={{ display: 'inline-flex', alignItems: 'center', gap: 12 }}>
-      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-        <svg width="34" height="36" viewBox="0 0 34 36" fill="none" aria-hidden="true">
-          <rect width="34" height="36" rx="4" fill={isWhite ? '#FFFFFF' : '#74B72E'} />
-          <path d="M5 18L15 31H19L29 18L24.5 18L17 27.5L9.5 18H5Z" fill={isWhite ? '#74B72E' : '#FFFFFF'} />
-          <circle cx="17" cy="11.5" r="5" fill="#F48220" stroke={isWhite ? '#74B72E' : '#FFFFFF'} strokeWidth="1.5" />
-        </svg>
-        <span style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
-          <span
-            style={{
-              fontFamily: 'var(--font-display)',
-              fontWeight: 800,
-              fontSize: 18,
-              letterSpacing: '-0.03em',
-              color: wordColor,
-            }}
-          >
-            insecticides
-          </span>
-          <span
-            style={{
-              fontFamily: 'var(--font-body)',
-              fontWeight: 600,
-              fontSize: 7.5,
-              letterSpacing: '0.09em',
-              textTransform: 'uppercase',
-              color: subColor,
-              marginTop: 2,
-              alignSelf: 'flex-end',
-            }}
-          >
-            (INDIA) LIMITED
-          </span>
-        </span>
-      </span>
-
-      {showAnniversary && (
-        <>
-          <span style={{ width: 1, height: 30, background: dividerColor }} aria-hidden="true" />
-          <AnniversaryBadge compact variant={variant} />
-        </>
-      )}
+    <span className="brand-mark" style={{ display: 'inline-flex', alignItems: 'center' }}>
+      <img
+        src={src || '/images/iil-logo-25.webp'}
+        alt="Insecticides (India) Limited — 25 Years"
+        width="260"
+        height="48"
+        fetchPriority={isWhite ? undefined : 'high'}
+        loading={isWhite ? 'lazy' : 'eager'}
+        decoding="async"
+        style={{
+          height: isWhite ? 46 : 44,
+          width: 'auto',
+          display: 'block',
+          objectFit: 'contain',
+          ...(isWhite ? { filter: 'brightness(0) invert(1)' } : {}),
+        }}
+      />
     </span>
   );
 }
 
 /**
- * 25 Years Anniversary Mark matching Figma ("25 के हम साथ बढ़ते कदम")
+ * Official 25 Years Anniversary Mark ("25 के हम साथ बढ़ते क़दम")
  */
 export function AnniversaryBadge({ compact = false, variant = 'color' }) {
   const isWhite = variant === 'white';
-  const scale = compact ? 0.56 : 1;
-  const w = Math.round(180 * scale);
-  const h = Math.round(70 * scale);
-
   return (
-    <span style={{ display: 'inline-flex', alignItems: 'center', gap: compact ? 4 : 8 }} aria-label="25 Years Anniversary">
-      <svg width={w} height={h} viewBox="0 0 180 70" fill="none">
-        <defs>
-          <linearGradient id="anniv2" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor={isWhite ? '#FFFFFF' : '#74B72E'} />
-            <stop offset="50%" stopColor={isWhite ? '#E6F5E9' : '#00A3E0'} />
-            <stop offset="100%" stopColor={isWhite ? '#FFFFFF' : '#E6007E'} />
-          </linearGradient>
-        </defs>
-        <text
-          x="2"
-          y="54"
-          fontFamily="var(--font-display)"
-          fontWeight="900"
-          fontSize="58"
-          letterSpacing="-3"
-          fill={isWhite ? '#FFFFFF' : 'url(#anniv2)'}
-        >
-          25
-        </text>
-        <text
-          x="74"
-          y="25"
-          fontFamily="var(--font-display)"
-          fontWeight="800"
-          fontSize="16"
-          fill={isWhite ? '#FFFFFF' : '#E6007E'}
-        >
-          के हम
-        </text>
-        <text
-          x="74"
-          y="42"
-          fontFamily="var(--font-display)"
-          fontWeight="800"
-          fontSize="15"
-          fill={isWhite ? '#DDF3E4' : '#008B45'}
-        >
-          साथ बढ़ते
-        </text>
-        <text
-          x="74"
-          y="58"
-          fontFamily="var(--font-display)"
-          fontWeight="800"
-          fontSize="15"
-          fill={isWhite ? '#FFE1C4' : '#F48220'}
-        >
-          कदम
-        </text>
-        {/* Subtle sparkles */}
-        <path d="M150 10L152 15L157 17L152 19L150 24L148 19L143 17L148 15Z" fill={isWhite ? '#A9E8BF' : '#00AEEF'} />
-        <path d="M164 20L165.5 23.5L169 25L165.5 26.5L164 30L162.5 26.5L159 25L162.5 23.5Z" fill={isWhite ? '#FFFFFF' : '#74B72E'} />
-      </svg>
+    <span style={{ display: 'inline-flex', alignItems: 'center' }} aria-label="25 Years Anniversary">
+      <img
+        src="/images/iil-25-badge.webp"
+        alt="25 Years — के हम साथ बढ़ते क़दम"
+        loading="lazy"
+        decoding="async"
+        style={{
+          height: compact ? 34 : 74,
+          width: 'auto',
+          display: 'block',
+          objectFit: 'contain',
+          ...(isWhite ? { filter: 'brightness(0) invert(1)' } : {}),
+        }}
+      />
     </span>
   );
 }
 
 /**
- * Tractor Brand IIL Circular Emblem (seen above "Our Solutions" in Homepage v2)
+ * Tractor Brand IIL Circular Emblem (seen above "Our Solutions")
  */
 export function TractorBrandEmblem() {
   return (
@@ -145,7 +73,6 @@ export function TractorBrandEmblem() {
         <text x="32" y="13" textAnchor="middle" fontSize="5.2" fontWeight="800" fill="#1E2421" letterSpacing="0.5">
           TRACTOR BRAND
         </text>
-        {/* Minimal Tractor Icon */}
         <g transform="translate(15,19)" fill="#1E2421">
           <rect x="6" y="6" width="12" height="10" rx="1.5" fill="none" stroke="#1E2421" strokeWidth="1.6" />
           <path d="M18 11H28L30 18H18V11Z" />
@@ -164,7 +91,7 @@ export function TractorBrandEmblem() {
 }
 
 /**
- * Clean Collaboration Partner Marks (matches Figma "Our Collaborations")
+ * Collaboration Partner Marks ("Our Collaborations")
  */
 export function PartnerMark({ partnerKey, name }) {
   if (partnerKey === 'nissan') {

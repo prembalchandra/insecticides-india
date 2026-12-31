@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_sections_journey_showcases",
+  "info": { "displayName": "Journey Showcase", "icon": "clock" },
+  "options": {},
+  "attributes": {
+    "sectionId": { "type": "string" },
+    "isVisible": { "type": "boolean", "default": true },
+    "backgroundColor": { "type": "string" },
+    "backgroundImage": { "type": "component", "repeatable": false, "component": "shared.media-image" },
+    "heading": { "type": "string", "required": true },
+    "subtitle": { "type": "text" },
+    "highlights": { "type": "component", "repeatable": true, "component": "shared.card-item" },
+    "timelineEyebrow": { "type": "string", "default": "OUR GROWTH TIMELINE" },
+    "timelineHeading": { "type": "string", "default": "Every Milestone. A Step Forward." },
+    "timelineSubtitle": { "type": "text" },
+    "milestones": { "type": "component", "repeatable": true, "component": "shared.card-item" }
+  }
+}

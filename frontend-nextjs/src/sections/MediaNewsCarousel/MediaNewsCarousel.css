@@ -11,7 +11,7 @@
   grid-template-columns: minmax(290px, 340px) minmax(0, 1fr);
   gap: 44px;
   align-items: center;
-  padding-left: max(var(--container-gutter), calc((100vw - var(--container-max)) / 2 + var(--container-gutter)));
+  padding-left: max(5%, calc((100vw - 1380px) / 2));
 }
 
 .media-news__intro {

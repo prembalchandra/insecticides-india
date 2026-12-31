@@ -18,7 +18,7 @@ export default function CtaBanner({ data }) {
       <section className="cta-banner cta-banner--frosted">
         <img loading="lazy" decoding="async" src={bgUrl} alt="" className="cta-banner__bg" aria-hidden="true" />
         <div className="cta-banner__tint-lab" aria-hidden="true" />
-        <div className="site-wrap cta-banner__frosted-inner">
+        <div className="srcn-container cta-banner__frosted-inner">
           <AnimatedReveal className="cta-banner__glass-card" y={28}>
             {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
             <h2 className="cta-banner__glass-title">{data?.heading}</h2>
@@ -38,7 +38,7 @@ export default function CtaBanner({ data }) {
     <section className="cta-banner cta-banner--green">
       <img loading="lazy" decoding="async" src={bgUrl} alt="" className="cta-banner__bg" aria-hidden="true" />
       <div className="cta-banner__tint-green" aria-hidden="true" />
-      <div className="site-wrap cta-banner__center-inner">
+      <div className="srcn-container cta-banner__center-inner">
         <AnimatedReveal y={22}>
           {data?.eyebrow && <span className="cta-banner__eyebrow">{data.eyebrow}</span>}
           <h2 className="cta-banner__green-title">{data?.heading}</h2>

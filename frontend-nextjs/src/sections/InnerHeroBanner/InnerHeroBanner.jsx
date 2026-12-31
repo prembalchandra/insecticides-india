@@ -25,7 +25,7 @@ export default function InnerHeroBanner({ data }) {
       <img fetchPriority="high" loading="eager" decoding="async" src={bgUrl} alt="" className="inner-hero-banner__bg" aria-hidden="true" />
       <div className="inner-hero-banner__overlay" aria-hidden="true" />
 
-      <div className="site-wrap-wide inner-hero-banner__inner">
+      <div className="srcn-container inner-hero-banner__inner">
         {breadcrumbs.length > 0 && (
           <nav className="inner-hero-banner__breadcrumbs" aria-label="Breadcrumb">
             {breadcrumbs.map((crumb, idx) => {

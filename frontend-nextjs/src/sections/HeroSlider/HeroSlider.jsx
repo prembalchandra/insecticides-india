@@ -31,7 +31,7 @@ export default function HeroSlider({ data }) {
               <div className="hero-slide">
                 <img fetchPriority="high" loading="eager" decoding="async" src={imgUrl} alt={slide.title?.replace(/\n/g, ' ')} className="hero-slide__bg" />
                 <div className="hero-slide__overlay" aria-hidden="true" />
-                <div className="site-wrap hero-slide__content">
+                <div className="srcn-container hero-slide__content">
                   {slide.eyebrow && <span className="hero-slide__eyebrow">{slide.eyebrow}</span>}
                   <h1 className="hero-slide__title">{slide.title}</h1>
                   {slide.subtitle && <p className="hero-slide__subtitle">{slide.subtitle}</p>}

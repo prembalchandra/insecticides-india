@@ -17,7 +17,7 @@ export default function FeatureSplit({ data }) {
         imageLeft ? 'is-reversed' : ''
       }`}
     >
-      <div className="site-wrap feature-split__inner">
+      <div className="srcn-container feature-split__inner">
         <AnimatedReveal className="feature-split__content" y={24}>
           {data?.eyebrow && <span className="feature-split__pill">{data.eyebrow}</span>}
           <h2 className="feature-split__heading">{data?.heading}</h2>

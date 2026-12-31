@@ -166,6 +166,12 @@ export async function getProducts(filters = {}) {
         image: p.mainImage || p.image,
         category: typeof p.category === 'object' ? p.category?.name : p.category,
         description: p.fullDescription || p.description,
+        packSizes: Array.isArray(p.packSizes)
+          ? p.packSizes.map((ps) => (typeof ps === 'object' ? ps?.value || '' : ps)).filter(Boolean)
+          : [],
+        features: Array.isArray(p.features)
+          ? p.features.map((f) => (typeof f === 'object' ? f?.value || '' : f)).filter(Boolean)
+          : [],
       }));
   }
   let list = [...fallbackProducts];

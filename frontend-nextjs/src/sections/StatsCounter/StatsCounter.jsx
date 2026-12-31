@@ -66,7 +66,7 @@ export default function StatsCounter({ data }) {
 
   return (
     <section ref={sectionRef} className={`stats-counter-section stats-counter--${theme}`}>
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="stats-counter__top">
           <div>
             {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}

@@ -10,7 +10,7 @@ export default function PartnerLogos({ data }) {
 
   return (
     <section id="collaborations" className="partner-logos-section">
-      <div className="site-wrap">
+      <div className="srcn-container">
         <div className="section-heading-box">
           {data?.eyebrow && <span className="section-label">{data.eyebrow}</span>}
           <h2 className="section-heading">{data?.heading || 'Our Collaborations'}</h2>
