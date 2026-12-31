@@ -12,6 +12,11 @@ import {
   fallbackCropSolutions,
   fallbackBlogs,
 } from '@/data/fallbackData';
+import {
+  syncedNavOverrides,
+  syncedProducts,
+  syncedPages,
+} from '@/data/liveCatalogFallback';
 
 const STRAPI_URL = process.env.NEXT_PUBLIC_STRAPI_URL || 'http://localhost:1337';
 const STRAPI_TOKEN = process.env.STRAPI_API_TOKEN || '';
@@ -76,7 +81,20 @@ export async function getGlobalSettings() {
     tags: ['global-setting'],
   });
   const g = data?.data;
-  if (!g) return fallbackGlobalSettings;
+  if (!g) {
+    return {
+      ...fallbackGlobalSettings,
+      navItems: fallbackGlobalSettings.navItems.map((item) => {
+        if (item.label === 'ABOUT US') {
+          return { ...item, children: syncedNavOverrides.ABOUT_US };
+        }
+        if (item.label === 'SOLUTIONS') {
+          return { ...item, href: '/insecticide', children: syncedNavOverrides.SOLUTIONS };
+        }
+        return item;
+      }),
+    };
+  }
 
   // Normalize Strapi 5 global-setting fields cleanly for Header & Footer
   const navItems = Array.isArray(g.headerMenu) && g.headerMenu.length > 0
@@ -130,7 +148,7 @@ export async function getPageBySlug(slug) {
   if (item?.sections?.length) {
     return item;
   }
-  return fallbackPages[slug] || fallbackPages['home'];
+  return syncedPages[slug] || fallbackPages[slug] || fallbackPages['home'];
 }
 
 /**
@@ -174,7 +192,7 @@ export async function getProducts(filters = {}) {
           : [],
       }));
   }
-  let list = [...fallbackProducts];
+  let list = [...(syncedProducts.length ? syncedProducts : fallbackProducts)];
   if (filters.category && filters.category !== 'All') {
     list = list.filter((p) => p.category === filters.category);
   }
